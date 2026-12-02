@@ -1,4 +1,4 @@
-# my_app
+# EduResult using Flutter
 
 A new Flutter project.
 
